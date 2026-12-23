@@ -1,7 +1,8 @@
 # Azure-Secure-Terraform-Pipeline
 
-**Video Walkthrough:** <!-- LOOM LINK HERE -->
-**Jeremiah Brown | Azure Cloud Engineer | [LinkedIn](https://www.linkedin.com/in/jeremiah-brown12/)**
+**Video Walkthrough:** https://www.loom.com/share/7878c3503c41469682d19f88757311bf
+
+Jeremiah Brown | Azure Cloud Engineer | [LinkedIn](https://www.linkedin.com/in/jeremiah-brown12/)
 
 A security-gated CI/CD pipeline that deploys Azure infrastructure with Terraform, blocks insecure changes with Checkov, and uses Azure OpenAI to post fix suggestions on pull requests.
 
